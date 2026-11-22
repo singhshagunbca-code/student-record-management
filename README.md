@@ -1,20 +1,36 @@
-# 🎓 Student Record Management System
+🎓 Student Record Management System
 
-A Python-based CLI application designed to
-manage student records efficiently.
+A Python-based CLI application designed to manage student records easily.
 
-## 🚀 Features
-- Add student records
-- View student details
-- Manage student information
+🚀 Features
 
-## 🛠️ Technologies Used
+- Add new student records
+- View all students
+- Search students by name
+- Update student information
+- Delete student records
+
+🛠️ Technologies Used
+
 - Python
+- Functions
+- Lists and Dictionaries
+- Conditional Statements
+- Loops
 
-## 👩‍💻 About the Developer
-Created by Shagun Singh
+📂 Project Structure
+
+- "student_record_management.py" – Main application file
+- "README.md" – Project documentation
+
+👩‍💻 Developer
+
+Shagun Singh
+
 BCA Student | Aspiring Full Stack Developer
 
-## 🎯 Purpose
-Built as a programming project to improve
-my Python and problem-solving skills.
+GitHub: https://github.com/singhshagunbca-code
+
+---
+
+⭐ Thanks for visiting my project!
